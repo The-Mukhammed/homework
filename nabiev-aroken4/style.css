@@ -1,0 +1,61 @@
+* {
+	font-family: sans-serif;
+	color: aliceblue;
+}
+
+body {
+	background-color: #2483a6;
+}
+
+.button {
+	color: black;
+	border-radius: 15px;
+	cursor: pointer;
+	margin-left: 25px;
+	padding: 5px 10px 5px 10px;
+	border-color: #2483a6;
+	font-weight: 300;
+	margin-bottom: 12px;
+}
+
+textarea {
+	resize: vertical;
+	max-height: 200px;
+	min-height: 40px;
+	display: block;
+	color: #000000;
+	width: 250px;
+	margin-bottom: 15px;
+	border-radius: 10px;
+}
+
+fieldset {
+	border: none;
+}
+
+.input1 {
+	display: block;
+	color: #000000;
+	padding: 3px 5px;
+	margin: 7px 0 7px 0;
+	width: 240px;
+	border-radius: 7px;
+	border-color: aliceblue;
+}
+
+.legend1 {
+	padding-bottom: 20px;
+	font-weight: 700;
+}
+
+.form-group {
+	padding: 10px 20px 20px 20px;
+}
+
+form {
+	border: 1px solid #ffffff;
+	border-radius: 10px;
+	padding: 15px;
+	max-width: 300px;
+	margin: auto;
+}
