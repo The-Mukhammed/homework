@@ -1,0 +1,43 @@
+html {
+	font-family: sans-serif;
+}
+
+body * {
+	box-sizing: border-box;
+}
+
+ul {
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+.nav-link {
+	color: black;
+}
+
+.container {
+	max-width: 1320px;
+	padding: 0 15px;
+	margin: 0 auto;
+}
+
+.logo {
+	border: 30px solid black;
+	border-radius: 50%;
+}
+
+.header {
+	border-bottom: 1px solid black;
+}
+
+.header-container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 20px 0 20px 0;
+	gap: 20px;
+	flex-wrap: wrap;
+}
