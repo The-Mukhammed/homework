@@ -3,16 +3,6 @@
 	padding-bottom: 120px;
 }
 
-.article-title {
-	font-family: Oswald;
-	font-weight: 600;
-	line-height: 115%;
-	text-transform: uppercase;
-	color: #2c332f;
-	max-width: 596px;
-	margin-bottom: 40px;
-}
-
 .article-text {
 	margin-bottom: 20px;
 	font-weight: 400;
@@ -35,10 +25,6 @@
 
 .article-title-medium {
 	font-size: 36px;
-}
-
-.article-title-large {
-	font-size: 48px;
 }
 
 .article-list {
