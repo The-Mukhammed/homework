@@ -82,4 +82,13 @@
 	border-radius: 50%;
 	border: none;
 	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+.article-play-button:hover {
+	background-color: #359efa;
+}
+
+.article-play-button:not(:disabled):active {
+	background-color: #297bc2;
 }
